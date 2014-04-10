@@ -1,5 +1,5 @@
 * [1. Introduction](https://github.com/t3b/t3b_template/wiki/1.-Introduction)
- * [1.1 Introduction](https://github.com/t3b/t3b_template/wiki/1.1-Installation)
+ * [1.1 Installation](https://github.com/t3b/t3b_template/wiki/1.1-Installation)
 * [2. GruntJS](https://github.com/t3b/t3b_template/wiki/2.-GruntJS)
  * [2.1 Tasks](https://github.com/t3b/t3b_template/wiki/2.1-Tasks)
   * [2.1.1 Default](https://github.com/t3b/t3b_template/wiki/2.1.1-Default)

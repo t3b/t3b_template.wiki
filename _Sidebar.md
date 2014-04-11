@@ -11,4 +11,4 @@
  * [3.1 Structure](https://github.com/t3b/t3b_template/wiki/3.1-Structure)
  * [3.2 Mixins](https://github.com/t3b/t3b_template/wiki/3.2-Mixins)
  * [3.3 Functions](https://github.com/t3b/t3b_template/wiki/3.3-Functions)
- * [3.4 Default Variables](https://github.com/t3b/t3b_template/wiki/3.3-Functions)
+ * [3.4 Default Variables](https://github.com/t3b/t3b_template/wiki/3.4-Default-Variables)

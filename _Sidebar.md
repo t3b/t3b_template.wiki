@@ -8,7 +8,7 @@
   * [2.1.3 Deploy](https://github.com/t3b/t3b_template/wiki/2.1.3-Deploy)
   * [2.1.4 UnDeploy](https://github.com/t3b/t3b_template/wiki/2.1.4-UnDeploy)
 * [3. SCSS](https://github.com/t3b/t3b_template/wiki/3.-SCSS)
- * [3.1 Structure](https://github.com/t3b/t3b_template/wiki/3.1-Structure)
+ * [3.1 Introduction](https://github.com/t3b/t3b_template/wiki/3.1-Introduction)
  * [3.2 Mixins](https://github.com/t3b/t3b_template/wiki/3.2-Mixins)
  * [3.3 Functions](https://github.com/t3b/t3b_template/wiki/3.3-Functions)
  * [3.4 Default Variables](https://github.com/t3b/t3b_template/wiki/3.4-Default-Variables)

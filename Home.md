@@ -1,3 +1,3 @@
 Welcome to the t3b_frontend wiki! This wiki contains additional information about the t3b_template boilerplate extension. For detailed information about the code, please refer to the inline documentation inside the sources.
 
-For starters, take a look at the [Installation Guide](https://github.com/t3b/t3b_template/wiki/1.1-Installation).
+At first, follow the [Installation Guide](https://github.com/t3b/t3b_template/wiki/1.1-Installation) and work your way trough the documentation - Do you have any issues with the package? File an issue or submit a pull request.
